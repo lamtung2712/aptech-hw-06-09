@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bài 2 - Layout Flexbox</title>
+  <style>
+
+
+
+    .header {
+      display: flex;               
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      background: #f0f0f0;
+    }
+    .logo img { height: 40px; }
+    .menu {
+      display: flex;             
+      gap: 20px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    .login-btn {
+      padding: 6px 12px;
+      background: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+
+    .content {
+      display: flex;               
+      min-height: 60vh;             
+    }
+    .sidebar {
+      width: 240px;                 
+      padding: 16px;
+      background: #fafafa;
+      border-right: 1px solid #eee;
+    }
+    .main {
+      flex: 1;                     
+      padding: 16px;
+      background: #fff;
+    }
+
+
+    .footer {
+      padding: 12px 20px;
+      text-align: center;
+      background: black;
+      color: #fff;
+    }
+
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <img src="asset/image/un-logo.png" alt="Logo">
+    </div>
+    <ul class="menu">
+      <li>Trang chủ</li>
+      <li>Giới thiệu</li>
+      <li>Liên hệ</li>
+    </ul>
+    <button class="login-btn">Đăng nhập</button>
+  </header>
+
+
+  <div class="content">
+    <aside class="sidebar">
+      <h3>Sidebar</h3>
+      <ul>
+        <li>Link 1</li>
+        <li>Link 2</li>
+        <li>Link 3</li>
+      </ul>
+    </aside>
+    <main class="main">
+        <h2>Gallery</h2>
+      <div class="gallery">
+        <img src="asset/image/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI0LTAzL3Jhd3BpeGVsX29mZmljZV8yNV9ibGFua19iYW5uZXJfb25fZW1wdHlfc2NlbmVfb2ZfdmludGFnZV9tdXNldV80NWQzZDk2NC0zMDQyLTRkYWQtODRlNi04NGI5MDQwYzJlNjEtcm0xODEwLTAxLW1vY2t1cC5wbmc.webp" alt="Ảnh 1">
+
+      </div>
+    </main>
+  </div>
+
+
+  <footer class="footer">
+    Footer 
+  </footer>
+</body>
+</html>
